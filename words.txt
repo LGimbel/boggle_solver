@@ -82954,7 +82954,6 @@ destitutely
 destituteness
 destituting
 destitution
-desto
 destool
 destoolment
 destour
@@ -214782,7 +214781,6 @@ ornithurae
 ornithuric
 ornithurous
 ornithvrous
-ornoite
 oroanal
 orobanchaceae
 orobanchaceous
@@ -320359,6 +320357,7 @@ textbook
 textbookish
 textbookless
 textbooks
+texted
 textiferous
 textile
 textiles
